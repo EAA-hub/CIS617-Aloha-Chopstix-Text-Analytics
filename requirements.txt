@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+apify-client
+spacy
+nltk
+scikit-learn
+pytextrank
+transformers
+torch
+sentence-transformers

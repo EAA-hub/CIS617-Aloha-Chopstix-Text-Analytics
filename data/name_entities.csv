@@ -1,0 +1,142 @@
+review_id,google_review_id,entity,label,label_meaning,start_char,end_char,rating,sentiment_group,review_date,entity_clean
+7,Ci9DQUlRQUNvZENodHljRjlvT204MUxUVkZjVzlQUlROek0xRmZUWGN5VEVsNlRsRRAB,lo mein,PRODUCT,"Objects, vehicles, foods, etc. (not services)",18,25,5,Positive (4-5),2026-06-08,lo mein
+8,Ci9DQUlRQUNvZENodHljRjlvT2pReVRrWTJVMlI2VlU1TFNYZFNObGxyUmxCYU5GRRAB,Singapore rice noodle,PRODUCT,"Objects, vehicles, foods, etc. (not services)",78,99,5,Positive (4-5),2026-05-06,singapore noodles
+8,Ci9DQUlRQUNvZENodHljRjlvT2pReVRrWTJVMlI2VlU1TFNYZFNObGxyUmxCYU5GRRAB,Mei Fun,PRODUCT,"Objects, vehicles, foods, etc. (not services)",101,108,5,Positive (4-5),2026-05-06,singapore noodles
+9,Ci9DQUlRQUNvZENodHljRjlvT2tKMWNHa3lkemwxVjI5SlRtdElSM1p5YkhGR1oxRRAB,30 minutes,TIME,Times smaller than a day,35,45,5,Positive (4-5),2026-04-08,30 minutes
+10,Ci9DQUlRQUNvZENodHljRjlvT2xsNWR5MWZNVmRtVWxwa1kwMUNiV2wxVWxCQlNIYxAB,around 3 weeks ago,DATE,Absolute or relative dates or periods,79,97,3,Mixed (3),2026-04-04,around 3 weeks ago
+10,Ci9DQUlRQUNvZENodHljRjlvT2xsNWR5MWZNVmRtVWxwa1kwMUNiV2wxVWxCQlNIYxAB,every single week,DATE,Absolute or relative dates or periods,137,154,3,Mixed (3),2026-04-04,every single week
+13,Ci9DQUlRQUNvZENodHljRjlvT21sMllVOXNOVk5CWVdjNWRVWTBhR3MwUmtwVWVsRRAB,General Tso's chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",22,43,1,Negative (1-2),2026-02-19,general tso's chicken
+13,Ci9DQUlRQUNvZENodHljRjlvT21sMllVOXNOVk5CWVdjNWRVWTBhR3MwUmtwVWVsRRAB,Sesame chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",48,62,1,Negative (1-2),2026-02-19,sesame chicken
+13,Ci9DQUlRQUNvZENodHljRjlvT21sMllVOXNOVk5CWVdjNWRVWTBhR3MwUmtwVWVsRRAB,General Tso's,PRODUCT,"Objects, vehicles, foods, etc. (not services)",99,112,1,Negative (1-2),2026-02-19,general tso's chicken
+13,Ci9DQUlRQUNvZENodHljRjlvT21sMllVOXNOVk5CWVdjNWRVWTBhR3MwUmtwVWVsRRAB,sesame chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",892,906,1,Negative (1-2),2026-02-19,sesame chicken
+13,Ci9DQUlRQUNvZENodHljRjlvT21sMllVOXNOVk5CWVdjNWRVWTBhR3MwUmtwVWVsRRAB,KC,GPE,"Countries, cities, states",1172,1174,1,Negative (1-2),2026-02-19,kansas city
+14,Ci9DQUlRQUNvZENodHljRjlvT2pWU1dqZHZXWFYzWkMxUVZuWmhZWFYzVkd4cU0wRRAB,orange chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",10,24,1,Negative (1-2),2026-02-11,orange chicken
+16,Ci9DQUlRQUNvZENodHljRjlvT21wVmNHeFZZekpvZFZsUlNsQnhXUzFLWm1oTWVIYxAB,lunch special,PRODUCT,"Objects, vehicles, foods, etc. (not services)",49,62,5,Positive (4-5),2025-12-18,lunch special
+17,Ci9DQUlRQUNvZENodHljRjlvT2tGeWIySlFWbnBPUzNGeFNrNVNYMDFVYm5aSVRIYxAB,kung pao chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",86,102,4,Positive (4-5),2025-12-14,kung pao chicken
+20,Ci9DQUlRQUNvZENodHljRjlvT2tKc1NHSTJjWGd0VldWa1FUZ3lhRjlNTVhSemRHYxAB,wonton,PRODUCT,"Objects, vehicles, foods, etc. (not services)",85,91,4,Positive (4-5),2025-11-30,wonton
+20,Ci9DQUlRQUNvZENodHljRjlvT2tKc1NHSTJjWGd0VldWa1FUZ3lhRjlNTVhSemRHYxAB,mapo tofu,PRODUCT,"Objects, vehicles, foods, etc. (not services)",101,110,4,Positive (4-5),2025-11-30,mapo tofu
+23,Ci9DQUlRQUNvZENodHljRjlvT21VMWFFTlFXSEpXVlRBNFExcHBNa2xNUmpsc2JuYxAB,crab rangoon,PRODUCT,"Objects, vehicles, foods, etc. (not services)",118,130,5,Positive (4-5),2025-10-08,crab rangoon
+23,Ci9DQUlRQUNvZENodHljRjlvT21VMWFFTlFXSEpXVlRBNFExcHBNa2xNUmpsc2JuYxAB,egg rolls,PRODUCT,"Objects, vehicles, foods, etc. (not services)",135,144,5,Positive (4-5),2025-10-08,egg rolls
+23,Ci9DQUlRQUNvZENodHljRjlvT21VMWFFTlFXSEpXVlRBNFExcHBNa2xNUmpsc2JuYxAB,sweet and sour sauce,PRODUCT,"Objects, vehicles, foods, etc. (not services)",158,178,5,Positive (4-5),2025-10-08,sweet and sour sauce
+26,Ci9DQUlRQUNvZENodHljRjlvT2pKd1VWTkRVRUYwZEdkYVEwZFNWVlp4VDNOc2NrRRAB,lunch special,PRODUCT,"Objects, vehicles, foods, etc. (not services)",42,55,5,Positive (4-5),2025-09-16,lunch special
+28,Ci9DQUlRQUNvZENodHljRjlvT2xKS2NHMUhVSFptUWsxeFgwVlpXbVJOVWxwMlZuYxAB,Ma La chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",14,27,1,Negative (1-2),2025-08-22,ma la chicken
+28,Ci9DQUlRQUNvZENodHljRjlvT2xKS2NHMUhVSFptUWsxeFgwVlpXbVJOVWxwMlZuYxAB,crispy szechuan,PRODUCT,"Objects, vehicles, foods, etc. (not services)",64,79,1,Negative (1-2),2025-08-22,ma la chicken
+28,Ci9DQUlRQUNvZENodHljRjlvT2xKS2NHMUhVSFptUWsxeFgwVlpXbVJOVWxwMlZuYxAB,Ma La chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",144,157,1,Negative (1-2),2025-08-22,ma la chicken
+28,Ci9DQUlRQUNvZENodHljRjlvT2xKS2NHMUhVSFptUWsxeFgwVlpXbVJOVWxwMlZuYxAB,sweet and sour chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",172,194,1,Negative (1-2),2025-08-22,sweet and sour chicken
+28,Ci9DQUlRQUNvZENodHljRjlvT2xKS2NHMUhVSFptUWsxeFgwVlpXbVJOVWxwMlZuYxAB,Ma La,PRODUCT,"Objects, vehicles, foods, etc. (not services)",240,245,1,Negative (1-2),2025-08-22,ma la chicken
+28,Ci9DQUlRQUNvZENodHljRjlvT2xKS2NHMUhVSFptUWsxeFgwVlpXbVJOVWxwMlZuYxAB,sweet and sour,PRODUCT,"Objects, vehicles, foods, etc. (not services)",263,277,1,Negative (1-2),2025-08-22,sweet and sour
+28,Ci9DQUlRQUNvZENodHljRjlvT2xKS2NHMUhVSFptUWsxeFgwVlpXbVJOVWxwMlZuYxAB,Egg Rolls,PRODUCT,"Objects, vehicles, foods, etc. (not services)",298,307,1,Negative (1-2),2025-08-22,egg rolls
+29,Ci9DQUlRQUNvZENodHljRjlvT2t3d00wNTZNRGxEWjJGQ1FXRlNRbXBtYkZnME1rRRAB,a couple days old,DATE,Absolute or relative dates or periods,65,82,1,Negative (1-2),2025-08-17,couple days old
+29,Ci9DQUlRQUNvZENodHljRjlvT2t3d00wNTZNRGxEWjJGQ1FXRlNRbXBtYkZnME1rRRAB,30 minutes,TIME,Times smaller than a day,160,170,1,Negative (1-2),2025-08-17,30 minutes
+33,Ci9DQUlRQUNvZENodHljRjlvT2s1SloyMWFNblZ4VFhZeldraElVRU0zT1ZSNFQzYxAB,combination lo mein,PRODUCT,"Objects, vehicles, foods, etc. (not services)",46,65,1,Negative (1-2),2025-06-18,lo mein
+40,ChZDSUhNMG9nS0VJQ0FnTURRNTYyTkhBEAE,fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",23,33,5,Positive (4-5),2025-03-15,fried rice
+41,ChdDSUhNMG9nS0VJQ0FnTURnX3VQNWt3RRAB,egg drop soup,PRODUCT,"Objects, vehicles, foods, etc. (not services)",105,118,4,Positive (4-5),2025-02-25,egg drop soup
+41,ChdDSUhNMG9nS0VJQ0FnTURnX3VQNWt3RRAB,fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",180,190,4,Positive (4-5),2025-02-25,fried rice
+42,ChdDSUhNMG9nS0VJQ0FnSUN2eWJUdm9BRRAB,Westport/Ku Med,FAC,"Buildings, airports, highways, bridges, etc.",50,65,3,Mixed (3),2025-02-11,westport/ku med
+42,ChdDSUhNMG9nS0VJQ0FnSUN2eWJUdm9BRRAB,doordash,ORG,"Companies, agencies, institutions, etc.",76,84,3,Mixed (3),2025-02-11,doordash
+42,ChdDSUhNMG9nS0VJQ0FnSUN2eWJUdm9BRRAB,doordash,ORG,"Companies, agencies, institutions, etc.",168,176,3,Mixed (3),2025-02-11,doordash
+42,ChdDSUhNMG9nS0VJQ0FnSUN2eWJUdm9BRRAB,last week,DATE,Absolute or relative dates or periods,406,415,3,Mixed (3),2025-02-11,last week
+42,ChdDSUhNMG9nS0VJQ0FnSUN2eWJUdm9BRRAB,hours ago,DATE,Absolute or relative dates or periods,667,676,3,Mixed (3),2025-02-11,hours ago
+45,ChZDSUhNMG9nS0VJQ0FnSURmZ3QtY1ZREAE,lo mein,PRODUCT,"Objects, vehicles, foods, etc. (not services)",170,177,5,Positive (4-5),2025-01-04,lo mein
+51,ChdDSUhNMG9nS0VJQ0FnSUNYOFotVzRBRRAB,all these years,DATE,Absolute or relative dates or periods,80,95,4,Positive (4-5),2024-10-17,all these years
+51,ChdDSUhNMG9nS0VJQ0FnSUNYOFotVzRBRRAB,buffet,PRODUCT,"Objects, vehicles, foods, etc. (not services)",104,110,4,Positive (4-5),2024-10-17,buffet
+51,ChdDSUhNMG9nS0VJQ0FnSUNYOFotVzRBRRAB,pineapple chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",198,215,4,Positive (4-5),2024-10-17,pineapple chicken
+51,ChdDSUhNMG9nS0VJQ0FnSUNYOFotVzRBRRAB,beef and broccoli,PRODUCT,"Objects, vehicles, foods, etc. (not services)",346,363,4,Positive (4-5),2024-10-17,beef and broccoli
+51,ChdDSUhNMG9nS0VJQ0FnSUNYOFotVzRBRRAB,spring rolls,PRODUCT,"Objects, vehicles, foods, etc. (not services)",545,557,4,Positive (4-5),2024-10-17,spring rolls
+51,ChdDSUhNMG9nS0VJQ0FnSUNYOFotVzRBRRAB,uber eats,ORG,"Companies, agencies, institutions, etc.",635,644,4,Positive (4-5),2024-10-17,uber eats
+51,ChdDSUhNMG9nS0VJQ0FnSUNYOFotVzRBRRAB,pineapple chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",702,719,4,Positive (4-5),2024-10-17,pineapple chicken
+54,ChZDSUhNMG9nS0VJQ0FnSUQ3OV91dVdREAE,crab rangoon,PRODUCT,"Objects, vehicles, foods, etc. (not services)",9,21,5,Positive (4-5),2024-08-29,crab rangoon
+54,ChZDSUhNMG9nS0VJQ0FnSUQ3OV91dVdREAE,Chicken fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",23,41,5,Positive (4-5),2024-08-29,chicken fried rice
+57,ChdDSUhNMG9nS0VJQ0FnSUR5Z0xhMGp3RRAB,KU Med Center,FAC,"Buildings, airports, highways, bridges, etc.",36,49,5,Positive (4-5),2024-08-01,ku med center
+57,ChdDSUhNMG9nS0VJQ0FnSUR5Z0xhMGp3RRAB,Ma La Crispy Chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",79,99,5,Positive (4-5),2024-08-01,ma la chicken
+57,ChdDSUhNMG9nS0VJQ0FnSUR5Z0xhMGp3RRAB,lunch specials,PRODUCT,"Objects, vehicles, foods, etc. (not services)",559,573,5,Positive (4-5),2024-08-01,lunch special
+57,ChdDSUhNMG9nS0VJQ0FnSUR5Z0xhMGp3RRAB,egg rolls,PRODUCT,"Objects, vehicles, foods, etc. (not services)",629,638,5,Positive (4-5),2024-08-01,egg rolls
+57,ChdDSUhNMG9nS0VJQ0FnSUR5Z0xhMGp3RRAB,crab rangoons,PRODUCT,"Objects, vehicles, foods, etc. (not services)",642,655,5,Positive (4-5),2024-08-01,crab rangoon
+57,ChdDSUhNMG9nS0VJQ0FnSUR5Z0xhMGp3RRAB,Szechuan Chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",661,677,5,Positive (4-5),2024-08-01,szechuan chicken
+57,ChdDSUhNMG9nS0VJQ0FnSUR5Z0xhMGp3RRAB,Cashew Chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",708,722,5,Positive (4-5),2024-08-01,cashew chicken
+58,ChdDSUhNMG9nS0VJQ0FnSUNibW9mTF9RRRAB,9:45,TIME,Times smaller than a day,40,44,1,Negative (1-2),2024-07-26,9:45
+58,ChdDSUhNMG9nS0VJQ0FnSUNibW9mTF9RRRAB,9:30,TIME,Times smaller than a day,94,98,1,Negative (1-2),2024-07-26,9:30
+60,ChZDSUhNMG9nS0VJQ0FnSURMOC0zRUhREAE,orange chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",10,24,1,Negative (1-2),2024-06-30,orange chicken
+60,ChZDSUhNMG9nS0VJQ0FnSURMOC0zRUhREAE,orange chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",42,56,1,Negative (1-2),2024-06-30,orange chicken
+61,ChZDSUhNMG9nS0VJQ0FnSURMM3EtM2ZnEAE,years,DATE,Absolute or relative dates or periods,38,43,5,Positive (4-5),2024-06-28,years
+62,ChdDSUhNMG9nS0VJQ0FnSURUbnNfQzNRRRAB,fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",28,38,5,Positive (4-5),2024-05-25,fried rice
+66,ChZDSUhNMG9nS0VJQ0FnSUNqaHRDeVlREAE,kung pao chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",11,27,5,Positive (4-5),2024-04-20,kung pao chicken
+70,ChZDSUhNMG9nS0VJQ0FnSUNEOWREU1B3EAE,egg rolls,PRODUCT,"Objects, vehicles, foods, etc. (not services)",30,39,1,Negative (1-2),2024-03-31,egg rolls
+70,ChZDSUhNMG9nS0VJQ0FnSUNEOWREU1B3EAE,Westport,GPE,"Countries, cities, states",194,202,1,Negative (1-2),2024-03-31,westport
+76,ChdDSUhNMG9nS0VJQ0FnSUROODZUbTJRRRAB,$10 dollars,MONEY,"Monetary values, including unit",238,249,5,Positive (4-5),2024-01-25,$10 dollars
+80,ChZDSUhNMG9nS0VJQ0FnSUMxd2EtdllnEAE,11 am,TIME,Times smaller than a day,180,185,1,Negative (1-2),2023-12-30,11 am
+80,ChZDSUhNMG9nS0VJQ0FnSUMxd2EtdllnEAE,2 pm different day,TIME,Times smaller than a day,241,259,1,Negative (1-2),2023-12-30,2 pm different day
+80,ChZDSUhNMG9nS0VJQ0FnSUMxd2EtdllnEAE,4 pm,TIME,Times smaller than a day,274,278,1,Negative (1-2),2023-12-30,4 pm
+80,ChZDSUhNMG9nS0VJQ0FnSUMxd2EtdllnEAE,the following week,DATE,Absolute or relative dates or periods,279,297,1,Negative (1-2),2023-12-30,following week
+80,ChZDSUhNMG9nS0VJQ0FnSUMxd2EtdllnEAE,last night,TIME,Times smaller than a day,322,332,1,Negative (1-2),2023-12-30,last night
+80,ChZDSUhNMG9nS0VJQ0FnSUMxd2EtdllnEAE,the health department,ORG,"Companies, agencies, institutions, etc.",354,375,1,Negative (1-2),2023-12-30,health department
+83,ChdDSUhNMG9nS0VJQ0FnSUNWX2FPM3d3RRAB,Honey chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",0,13,5,Positive (4-5),2023-12-09,honey chicken
+85,ChZDSUhNMG9nS0VJQ0FnSURGbHZpOFd3EAE,13 years,DATE,Absolute or relative dates or periods,39,47,5,Positive (4-5),2023-11-07,13 years
+85,ChZDSUhNMG9nS0VJQ0FnSURGbHZpOFd3EAE,last night,TIME,Times smaller than a day,76,86,5,Positive (4-5),2023-11-07,last night
+89,ChdDSUhNMG9nS0VJQ0FnSUNabzVQVjFnRRAB,Fried Rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",41,51,4,Positive (4-5),2023-09-17,fried rice
+89,ChdDSUhNMG9nS0VJQ0FnSUNabzVQVjFnRRAB,egg rolls,PRODUCT,"Objects, vehicles, foods, etc. (not services)",202,211,4,Positive (4-5),2023-09-17,egg rolls
+92,ChdDSUhNMG9nS0VJQ0FnSUNwOFl1TDVnRRAB,Honey chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",0,13,5,Positive (4-5),2023-08-05,honey chicken
+92,ChdDSUhNMG9nS0VJQ0FnSUNwOFl1TDVnRRAB,Fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",29,39,5,Positive (4-5),2023-08-05,fried rice
+95,ChdDSUhNMG9nS0VJQ0FnSUNKNzllWC1BRRAB,Seshuan Chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",12,27,1,Negative (1-2),2023-07-07,szechuan chicken
+97,ChZDSUhNMG9nS0VJQ0FnSUNKcE1UV05REAE,Mondays,DATE,Absolute or relative dates or periods,57,64,5,Positive (4-5),2023-06-21,mondays
+99,ChZDSUhNMG9nS0VJQ0FnSUR4aHV5Nk5nEAE,uber,ORG,"Companies, agencies, institutions, etc.",27,31,2,Negative (1-2),2023-06-06,uber eats
+101,ChdDSUhNMG9nS0VJQ0FnSURSaWJiZzhRRRAB,Kansas City,GPE,"Countries, cities, states",48,59,1,Negative (1-2),2023-04-28,kansas city
+101,ChdDSUhNMG9nS0VJQ0FnSURSaWJiZzhRRRAB,10 years,DATE,Absolute or relative dates or periods,70,78,1,Negative (1-2),2023-04-28,10 years
+101,ChdDSUhNMG9nS0VJQ0FnSURSaWJiZzhRRRAB,egg drop soup,PRODUCT,"Objects, vehicles, foods, etc. (not services)",130,143,1,Negative (1-2),2023-04-28,egg drop soup
+101,ChdDSUhNMG9nS0VJQ0FnSURSaWJiZzhRRRAB,lo mein,PRODUCT,"Objects, vehicles, foods, etc. (not services)",236,243,1,Negative (1-2),2023-04-28,lo mein
+101,ChdDSUhNMG9nS0VJQ0FnSURSaWJiZzhRRRAB,chicken fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",248,266,1,Negative (1-2),2023-04-28,chicken fried rice
+103,ChZDSUhNMG9nS0VJQ0FnSURSMHB6UkV3EAE,over $100,MONEY,"Monetary values, including unit",57,66,1,Negative (1-2),2023-04-21,over $100
+103,ChZDSUhNMG9nS0VJQ0FnSURSMHB6UkV3EAE,50 cents,MONEY,"Monetary values, including unit",166,174,1,Negative (1-2),2023-04-21,50 cents
+103,ChZDSUhNMG9nS0VJQ0FnSURSMHB6UkV3EAE,35 minutes,TIME,Times smaller than a day,336,346,1,Negative (1-2),2023-04-21,35 minutes
+107,ChZDSUhNMG9nS0VJQ0FnSUNScHBlb1hREAE,7 months,DATE,Absolute or relative dates or periods,321,329,2,Negative (1-2),2023-03-31,7 months
+107,ChZDSUhNMG9nS0VJQ0FnSUNScHBlb1hREAE,6 years,DATE,Absolute or relative dates or periods,483,490,2,Negative (1-2),2023-03-31,6 years
+109,ChZDSUhNMG9nS0VJQ0FnSURodmZYRFlnEAE,fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",17,27,1,Negative (1-2),2023-03-15,fried rice
+110,ChZDSUhNMG9nS0VJQ0FnSURoem9xNkJ3EAE,honey chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",116,129,4,Positive (4-5),2023-03-08,honey chicken
+118,ChdDSUhNMG9nS0VJQ0FnSUNoX0xtM3BBRRAB,Troost,FAC,"Buildings, airports, highways, bridges, etc.",114,120,1,Negative (1-2),2023-02-08,troost
+118,ChdDSUhNMG9nS0VJQ0FnSUNoX0xtM3BBRRAB,Kansas,GPE,"Countries, cities, states",124,130,1,Negative (1-2),2023-02-08,kansas
+118,ChdDSUhNMG9nS0VJQ0FnSUNoX0xtM3BBRRAB,Missouri,GPE,"Countries, cities, states",136,144,1,Negative (1-2),2023-02-08,missouri
+120,ChdDSUhNMG9nS0VJQ0FnSUNoeUlUbmdRRRAB,Singapore rice noodles,PRODUCT,"Objects, vehicles, foods, etc. (not services)",66,88,1,Negative (1-2),2023-02-03,singapore noodles
+120,ChdDSUhNMG9nS0VJQ0FnSUNoeUlUbmdRRRAB,13,MONEY,"Monetary values, including unit",213,215,1,Negative (1-2),2023-02-03,13
+124,ChZDSUhNMG9nS0VJQ0FnSUNCenNiMVNREAE,Christmas Day,DATE,Absolute or relative dates or periods,13,26,5,Positive (4-5),2022-12-25,christmas day
+127,ChdDSUhNMG9nS0VJQ0FnSUNCME96dHJnRRAB,Szechuan chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",75,91,4,Positive (4-5),2022-12-14,szechuan chicken
+127,ChdDSUhNMG9nS0VJQ0FnSUNCME96dHJnRRAB,Cantonese,NORP,Nationalities or religious or political groups,188,197,4,Positive (4-5),2022-12-14,cantonese
+128,ChdDSUhNMG9nS0VJQ0FnSUQtMzZlTF9RRRAB,years,DATE,Absolute or relative dates or periods,44,49,5,Positive (4-5),2022-12-13,years
+128,ChdDSUhNMG9nS0VJQ0FnSUQtMzZlTF9RRRAB,combination fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",160,182,5,Positive (4-5),2022-12-13,combination fried rice
+130,ChdDSUhNMG9nS0VJQ0FnSUMtbS1EaGhRRRAB,lo Mein,PRODUCT,"Objects, vehicles, foods, etc. (not services)",34,41,1,Negative (1-2),2022-11-14,lo mein
+130,ChdDSUhNMG9nS0VJQ0FnSUMtbS1EaGhRRRAB,egg rolls,PRODUCT,"Objects, vehicles, foods, etc. (not services)",115,124,1,Negative (1-2),2022-11-14,egg rolls
+130,ChdDSUhNMG9nS0VJQ0FnSUMtbS1EaGhRRRAB,30 dollar,MONEY,"Monetary values, including unit",132,141,1,Negative (1-2),2022-11-14,30 dollar
+133,ChZDSUhNMG9nS0VJQ0FnSURlOF9DZENnEAE,combination fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",39,61,4,Positive (4-5),2022-10-19,combination fried rice
+133,ChZDSUhNMG9nS0VJQ0FnSURlOF9DZENnEAE,Rangoon,PRODUCT,"Objects, vehicles, foods, etc. (not services)",78,85,4,Positive (4-5),2022-10-19,crab rangoon
+133,ChZDSUhNMG9nS0VJQ0FnSURlOF9DZENnEAE,about a week later,DATE,Absolute or relative dates or periods,118,136,4,Positive (4-5),2022-10-19,about a week later
+133,ChZDSUhNMG9nS0VJQ0FnSURlOF9DZENnEAE,beef and broccoli,PRODUCT,"Objects, vehicles, foods, etc. (not services)",240,257,4,Positive (4-5),2022-10-19,beef and broccoli
+134,ChZDSUhNMG9nS0VJQ0FnSUR1b3Jidkp3EAE,sweet and sour sauce,PRODUCT,"Objects, vehicles, foods, etc. (not services)",77,97,5,Positive (4-5),2022-08-16,sweet and sour sauce
+134,ChZDSUhNMG9nS0VJQ0FnSUR1b3Jidkp3EAE,egg drop soup,PRODUCT,"Objects, vehicles, foods, etc. (not services)",261,274,5,Positive (4-5),2022-08-16,egg drop soup
+134,ChZDSUhNMG9nS0VJQ0FnSUR1b3Jidkp3EAE,teriyaki beef stick appetizer,PRODUCT,"Objects, vehicles, foods, etc. (not services)",316,345,5,Positive (4-5),2022-08-16,teriyaki beef stick
+134,ChZDSUhNMG9nS0VJQ0FnSUR1b3Jidkp3EAE,Peking Express,ORG,"Companies, agencies, institutions, etc.",488,502,5,Positive (4-5),2022-08-16,peking express
+134,ChZDSUhNMG9nS0VJQ0FnSUR1b3Jidkp3EAE,sweet and sour sauce,PRODUCT,"Objects, vehicles, foods, etc. (not services)",544,564,5,Positive (4-5),2022-08-16,sweet and sour sauce
+135,ChZDSUhNMG9nS0VJQ0FnSUR1NE51Y0hREAE,cashew chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",6,20,5,Positive (4-5),2022-08-11,cashew chicken
+136,ChdDSUhNMG9nS0VJQ0FnSUN1NzRIa19BRRAB,crab rangoons,PRODUCT,"Objects, vehicles, foods, etc. (not services)",44,57,5,Positive (4-5),2022-08-09,crab rangoon
+141,ChdDSUhNMG9nS0VJQ0FnSURPOTZyQml3RRAB,the next day,DATE,Absolute or relative dates or periods,237,249,5,Positive (4-5),2022-07-16,next day
+142,ChZDSUhNMG9nS0VJQ0FnSURPcWJPZ1lBEAE,lunch special,PRODUCT,"Objects, vehicles, foods, etc. (not services)",17,30,3,Mixed (3),2022-07-08,lunch special
+142,ChZDSUhNMG9nS0VJQ0FnSURPcWJPZ1lBEAE,egg roll,PRODUCT,"Objects, vehicles, foods, etc. (not services)",50,58,3,Mixed (3),2022-07-08,egg rolls
+142,ChZDSUhNMG9nS0VJQ0FnSURPcWJPZ1lBEAE,crab Rangoon,PRODUCT,"Objects, vehicles, foods, etc. (not services)",63,75,3,Mixed (3),2022-07-08,crab rangoon
+142,ChZDSUhNMG9nS0VJQ0FnSURPcWJPZ1lBEAE,16.75,MONEY,"Monetary values, including unit",131,136,3,Mixed (3),2022-07-08,16.75
+145,ChdDSUhNMG9nS0VJQ0FnSUNPdXJiSzZnRRAB,3,MONEY,"Monetary values, including unit",89,90,2,Negative (1-2),2022-06-07,3
+146,ChdDSUhNMG9nS0VJQ0FnSUQybk9lLXFnRRAB,20 years,DATE,Absolute or relative dates or periods,159,167,5,Positive (4-5),2022-05-09,20 years
+147,ChZDSUhNMG9nS0VJQ0FnSUMyOGV1cGJnEAE,ma la crispy chicken,PRODUCT,"Objects, vehicles, foods, etc. (not services)",17,37,5,Positive (4-5),2022-04-24,ma la chicken
+151,ChZDSUhNMG9nS0VJQ0FnSURXMk42X1RREAE,Chicken Fried Rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",44,62,4,Positive (4-5),2022-04-02,chicken fried rice
+155,ChdDSUhNMG9nS0VJQ0FnSURta3YyMTh3RRAB,egg foo young,PRODUCT,"Objects, vehicles, foods, etc. (not services)",53,66,5,Positive (4-5),2022-01-23,egg foo young
+156,ChdDSUhNMG9nS0VJQ0FnSUNtczZpNGdBRRAB,over 23 years,DATE,Absolute or relative dates or periods,64,77,5,Positive (4-5),2022-01-08,over 23 years
+156,ChdDSUhNMG9nS0VJQ0FnSUNtczZpNGdBRRAB,Kansas City,GPE,"Countries, cities, states",99,110,5,Positive (4-5),2022-01-08,kansas city
+156,ChdDSUhNMG9nS0VJQ0FnSUNtczZpNGdBRRAB,lo mein,PRODUCT,"Objects, vehicles, foods, etc. (not services)",561,568,5,Positive (4-5),2022-01-08,lo mein
+156,ChdDSUhNMG9nS0VJQ0FnSUNtczZpNGdBRRAB,Kansas City,GPE,"Countries, cities, states",572,583,5,Positive (4-5),2022-01-08,kansas city
+166,ChdDSUhNMG9nS0VJQ0FnSUM2a0thRy1BRRAB,KC,GPE,"Countries, cities, states",51,53,5,Positive (4-5),2021-08-28,kansas city
+166,ChdDSUhNMG9nS0VJQ0FnSUM2a0thRy1BRRAB,egg rolls,PRODUCT,"Objects, vehicles, foods, etc. (not services)",268,277,5,Positive (4-5),2021-08-28,egg rolls
+172,ChZDSUhNMG9nS0VJQ0FnSUNxdkxfTUZnEAE,Singapore noodles,PRODUCT,"Objects, vehicles, foods, etc. (not services)",30,47,5,Positive (4-5),2021-05-31,singapore noodles
+172,ChZDSUhNMG9nS0VJQ0FnSUNxdkxfTUZnEAE,over a year,DATE,Absolute or relative dates or periods,52,63,5,Positive (4-5),2021-05-31,over a year
+172,ChZDSUhNMG9nS0VJQ0FnSUNxdkxfTUZnEAE,egg rolls,PRODUCT,"Objects, vehicles, foods, etc. (not services)",238,247,5,Positive (4-5),2021-05-31,egg rolls
+176,ChZDSUhNMG9nS0VJQ0FnSURLaHJmN1F3EAE,fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",18,28,5,Positive (4-5),2021-05-09,fried rice
+180,ChdDSUhNMG9nS0VJQ0FnSUR5ejhDU3N3RRAB,Kung Pao,PRODUCT,"Objects, vehicles, foods, etc. (not services)",118,126,5,Positive (4-5),2021-03-22,kung pao chicken
+184,ChZDSUhNMG9nS0VJQ0FnSUN5dnV5R0hBEAE,Mandarin house,ORG,"Companies, agencies, institutions, etc.",0,14,2,Negative (1-2),2021-02-01,mandarin house
+185,ChdDSUhNMG9nS0VJQ0FnSURTcTZXSXFRRRAB,fried rice,PRODUCT,"Objects, vehicles, foods, etc. (not services)",35,45,5,Positive (4-5),2021-01-09,fried rice
+194,ChZDSUhNMG9nS0VJQ0FnSUN3emJDTEFREAE,Kansas City,GPE,"Countries, cities, states",58,69,5,Positive (4-5),2020-10-06,kansas city
